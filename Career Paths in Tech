@@ -1,0 +1,23 @@
+# Carrer Paths in Tech
+
+A collaborative guide by James and Benjamin.
+
+## Table of Contents
+- Data Analyst
+- Software engineer
+- Data scientist
+- Systems operator
+
+## Introduction
+This section covers some of the career paths in tech.
+Each section is written by a different team member.
+
+## Data Analyst
+<!-- Data Analyst: Focuses on turning historical data into actionable insights. They monitor Key Performance Indicators (KPIs), build dashboards, and answer immediate business questions. -->
+
+## Data Scientist
+<!-- Data Scientist: Acts as a bridge between math, coding, and business strategy. Rather than just looking at what happened, they build predictive models, recommendation systems, and AI algorithms to forecast trends. -->
+
+## Software Engineer
+<!-- System Engineer: Focuses on infrastructure and architecture rather than just data points. They design, deploy, and maintain the computer systems, networks, and servers that allow an entire organization's technology to function efficiently. -->
+git commit -m "Set up project structure"
